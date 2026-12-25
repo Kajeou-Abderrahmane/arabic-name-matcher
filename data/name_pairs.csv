@@ -1,0 +1,221 @@
+﻿id,name_a,name_b,label,category,split,checked
+P001,Rachid,Rashid,same,french_english,build,yes
+P002,Hicham,Hisham,same,french_english,test,yes
+P003,Aicha,Aisha,same,french_english,build,yes
+P004,Bouchra,Bushra,same,french_english,test,yes
+P005,Achraf,Ashraf,same,french_english,build,yes
+P006,Ouafae,Wafa,same,french_english,test,yes
+P007,Naoual,Nawal,same,french_english,build,yes
+P008,Saloua,Salwa,same,french_english,test,yes
+P009,Kaoutar,Kawthar,same,french_english,build,yes
+P010,Youssef,Yusuf,same,french_english,test,yes
+P011,Mounir,Munir,same,french_english,build,yes
+P012,Noureddine,Nuruddin,same,french_english,test,yes
+P013,Toufik,Tawfiq,same,french_english,build,yes
+P014,Ouiam,Wiam,same,french_english,test,yes
+P015,Mustapha,Mustafa,same,french_english,build,yes
+P016,Charaf,Sharaf,same,french_english,test,yes
+P017,Ilyass,Elias,same,french_english,build,yes
+P018,Houda,Huda,same,french_english,test,yes
+P019,Soufiane,Sufyan,same,french_english,build,yes
+P020,Loubna,Lubna,same,french_english,test,yes
+P021,Marouane,Marwan,same,french_english,build,yes
+P022,Anouar,Anwar,same,french_english,test,yes
+P023,Chaimae,Shaima,same,french_english,build,yes
+P024,Ghizlane,Ghizlan,same,french_english,test,yes
+P025,Rachid Benjelloun,Rashid Benjelloun,same,french_english,build,yes
+P026,Hicham Cherkaoui,Hisham Sharqawi,same,french_english,test,yes
+P027,Mohamed,Muhammad,same,vowels,build,yes
+P028,Ahmed,Ahmad,same,vowels,test,yes
+P029,Fatima,Fatma,same,vowels,build,yes
+P030,Meryem,Mariam,same,vowels,test,yes
+P031,Zineb,Zaynab,same,vowels,build,yes
+P032,Khalid,Khaled,same,vowels,test,yes
+P033,Yassine,Yasin,same,vowels,build,yes
+P034,Hamza,Hamzah,same,vowels,test,yes
+P035,Said,Saeed,same,vowels,build,yes
+P036,Hussein,Houcine,same,vowels,test,yes
+P037,Karim,Kareem,same,vowels,build,yes
+P038,Jamal,Djamel,same,vowels,test,yes
+P039,Nadia,Nadya,same,vowels,build,yes
+P040,Souad,Suad,same,vowels,test,yes
+P041,Omar,Umar,same,vowels,build,yes
+P042,Othmane,Uthman,same,vowels,test,yes
+P043,Samira,Sameera,same,vowels,build,yes
+P044,Naima,Naeema,same,vowels,test,yes
+P045,Brahim,Ibrahim,same,vowels,build,yes
+P046,Driss,Idriss,same,vowels,test,yes
+P047,Hafid,Hafeed,same,vowels,build,yes
+P048,Malika,Maleeka,same,vowels,test,yes
+P049,Yahya,Yehia,same,vowels,build,yes
+P050,Jawad,Jaouad,same,vowels,test,yes
+P051,Sanae,Sana,same,vowels,build,yes
+P052,Hassan,Hasan,same,doubled_or_silent,build,yes
+P053,Yassine,Yassin,same,doubled_or_silent,test,yes
+P054,Amine,Amin,same,doubled_or_silent,build,yes
+P055,Mohammed,Mohamed,same,doubled_or_silent,test,yes
+P056,Abbas,Abas,same,doubled_or_silent,build,yes
+P057,Anass,Anas,same,doubled_or_silent,test,yes
+P058,Iliass,Ilyas,same,doubled_or_silent,build,yes
+P059,Jamila,Jamilla,same,doubled_or_silent,test,yes
+P060,Reda,Redda,same,doubled_or_silent,build,yes
+P061,Asmaa,Asma,same,doubled_or_silent,test,yes
+P062,Khadija,Khadijah,same,doubled_or_silent,build,yes
+P063,Zakaria,Zakariya,same,doubled_or_silent,test,yes
+P064,Nabil,Nabill,same,doubled_or_silent,build,yes
+P065,Salma,Selma,same,doubled_or_silent,test,yes
+P066,El Idrissi,Idrissi,same,article,build,yes
+P067,El Amrani,Al Amrani,same,article,test,yes
+P068,El Fassi,Elfassi,same,article,build,yes
+P069,Al Alaoui,Alaoui,different,article,test,yes
+P070,El Mansouri,Almansouri,same,article,build,yes
+P071,El Khattabi,Khattabi,same,article,test,yes
+P072,Karim El Amrani,Karim Amrani,different,article,build,yes
+P073,Nadia El Fassi,Nadia Al-Fassi,same,article,test,yes
+P074,Samir Elbakkali,Samir El Bakkali,same,article,build,yes
+P075,Hanane El Ouafi,Hanan Al Wafi,same,article,test,yes
+P076,Ben Ali,Benali,same,ben,build,yes
+P077,Bin Ali,Benali,same,ben,test,yes
+P078,Ben Omar,Benomar,same,ben,build,yes
+P079,Ben Said,Bensaid,same,ben,test,yes
+P080,Ben Moussa,Benmoussa,same,ben,build,yes
+P081,Rachid Benali,Rashid Bin Ali,same,ben,test,yes
+P082,Karima Ben Youssef,Karima Benyoussef,same,ben,build,yes
+P083,Omar Ibn Brahim,Omar Ben Brahim,same,ben,test,yes
+P084,Hind Bensouda,Hind Ben Souda,same,ben,build,yes
+P085,Abdelkader,Abdul Qadir,same,abd,build,yes
+P086,Abderrahmane,Abdul Rahman,same,abd,test,yes
+P087,Abdellah,Abdullah,same,abd,build,yes
+P088,Abdelaziz,Abdul Aziz,same,abd,test,yes
+P089,Abdessamad,Abdul Samad,same,abd,build,yes
+P090,Abdelhak,Abd El Haq,same,abd,test,yes
+P091,Abdelmajid,Abdulmajid,same,abd,build,yes
+P092,Abdennour,Abdel Nour,same,abd,test,yes
+P093,Abdeslam,Abdul Salam,same,abd,build,yes
+P094,Abdelilah,Abdul Ilah,same,abd,test,yes
+P095,Abderrahim Tazi,Abdel Rahim Tazi,same,abd,build,yes
+P096,محمد,Mohamed,same,arabic_script,build,yes
+P097,يوسف,Youssef,same,arabic_script,test,yes
+P098,رشيد,Rachid,same,arabic_script,build,yes
+P099,خديجة,Khadija,same,arabic_script,test,yes
+P100,فاطمة,Fatima,same,arabic_script,build,yes
+P101,عبد الرحمن,Abderrahmane,same,arabic_script,test,yes
+P102,بن علي,Benali,same,arabic_script,build,yes
+P103,حسن,Hassan,same,arabic_script,test,yes
+P104,سعيد,Said,same,arabic_script,build,yes
+P105,مريم,Meryem,same,arabic_script,test,yes
+P106,كريم,Karim,same,arabic_script,build,yes
+P107,هشام,Hicham,same,arabic_script,test,yes
+P108,الإدريسي,El Idrissi,same,arabic_script,build,yes
+P109,رشيد بن علي,Rachid Benali,same,arabic_script,test,yes
+P110,نوال,Naoual,same,arabic_script,build,yes
+P111,عائشة,Aicha,same,arabic_script,test,yes
+P112,عبد القادر,Abdelkader,same,arabic_script,build,yes
+P113,Rachid Benali,Benali Rachid,same,word_order,build,yes
+P114,Fatima El Amrani,El Amrani Fatima,same,word_order,test,yes
+P115,Youssef Tazi,Tazi Yusuf,same,word_order,build,yes
+P116,Amina Bennani,Bennani Amina,same,word_order,test,yes
+P117,Tarik,Tariq,same,gh_q_k,build,yes
+P118,Farouk,Faruq,same,gh_q_k,test,yes
+P119,Belkacem,Belgacem,different,gh_q_k,build,yes
+P120,Gharbi,Rharbi,same,gh_q_k,test,yes
+P121,Ishak,Ishaq,same,gh_q_k,build,yes
+P122,Kacem,Qasim,same,gh_q_k,test,yes
+P123,Ghali,Rhali,same,gh_q_k,build,yes
+P124,Lekbir,El Kebir,same,gh_q_k,test,yes
+P125,Fatima Zahra,Fatimazahra,same,joined_or_middle,build,yes
+P126,Fatima Zohra,Fatima-Zahra,same,joined_or_middle,test,yes
+P127,Mohamed Amine Tazi,Mohamed Tazi,same,joined_or_middle,build,yes
+P128,Salah Eddine,Salaheddine,same,joined_or_middle,test,yes
+P129,Nour El Houda,Nour Houda,same,joined_or_middle,build,yes
+P130,Mohamed Reda Alami,Mohammed Rida Alami,same,joined_or_middle,test,yes
+P131,Badr Eddine,Badreddine,same,joined_or_middle,build,yes
+P132,Samir,Samira,different,gender,build,yes
+P133,Amin,Amina,different,gender,test,yes
+P134,Said,Saida,different,gender,build,yes
+P135,Karim,Karima,different,gender,test,yes
+P136,Jamal,Jamila,different,gender,build,yes
+P137,Rachid,Rachida,different,gender,test,yes
+P138,Nabil,Nabila,different,gender,build,yes
+P139,Khalid,Khalida,different,gender,test,yes
+P140,Latif,Latifa,different,gender,build,yes
+P141,Farid,Farida,different,gender,test,yes
+P142,Naim,Naima,different,gender,build,yes
+P143,Hakim,Hakima,different,gender,test,yes
+P144,سعيد,Saida,different,gender,build,yes
+P145,Malik Tazi,Malika Tazi,different,gender,test,yes
+P146,Hassan,Hussein,different,similar_first_name,build,yes
+P147,Ahmed,Hamid,different,similar_first_name,test,yes
+P148,Mohamed,Mahmoud,different,similar_first_name,build,yes
+P149,Said,Saad,different,similar_first_name,test,yes
+P150,Karim,Akram,different,similar_first_name,build,yes
+P151,Salim,Salma,different,similar_first_name,test,yes
+P152,Omar,Ammar,different,similar_first_name,build,yes
+P153,Nadir,Nadia,different,similar_first_name,test,yes
+P154,Samir,Samar,different,similar_first_name,build,yes
+P155,Jamal,Kamal,different,similar_first_name,test,yes
+P156,Amine,Yamine,different,similar_first_name,build,yes
+P157,Rachid,Rafik,different,similar_first_name,test,yes
+P158,Hamid,Hamza,different,similar_first_name,build,yes
+P159,Hamid,Hafid,different,similar_first_name,test,yes
+P160,Khalid,Walid,different,similar_first_name,build,yes
+P161,Khalil,Khalid,different,similar_first_name,test,yes
+P162,Farid,Fouad,different,similar_first_name,build,yes
+P163,Mounir,Mourad,different,similar_first_name,test,yes
+P164,Tarik,Toufik,different,similar_first_name,build,yes
+P165,Nabil,Jamil,different,similar_first_name,test,yes
+P166,Sanae,Hanae,different,similar_first_name,build,yes
+P167,Salim,Slimane,different,similar_first_name,test,yes
+P168,Houda,Hind,different,similar_first_name,build,yes
+P169,Aziz,Azzedine,different,similar_first_name,test,yes
+P170,Karim,Kamil,different,similar_first_name,build,yes
+P171,Fatima,Fatiha,different,similar_first_name,test,yes
+P172,Kenza,Hamza,different,similar_first_name,build,yes
+P173,Nadia,Nada,different,similar_first_name,test,yes
+P174,Badr,Bachir,different,similar_first_name,build,yes
+P175,Driss,Anis,different,similar_first_name,test,yes
+P176,Ilham,Siham,different,similar_first_name,build,yes
+P177,Zineb,Zahra,different,similar_first_name,test,yes
+P178,Adil,Adnan,different,similar_first_name,build,yes
+P179,حسن,Hussein,different,similar_first_name,test,yes
+P180,كريم,Akram,different,similar_first_name,build,yes
+P181,محمد,Ahmed,different,similar_first_name,test,yes
+P182,محمد,Mahmoud,different,similar_first_name,build,yes
+P183,خالد,Khalil,different,similar_first_name,test,yes
+P184,Mohamed Alami,Mohamed Alaoui,different,different_surname,build,yes
+P185,Youssef Tazi,Youssef Fassi,different,different_surname,test,yes
+P186,Fatima Bennani,Fatima Berrada,different,different_surname,build,yes
+P187,Rachid Benali,Rachid Benomar,different,different_surname,test,yes
+P188,Karim Idrissi,Karim Amrani,different,different_surname,build,yes
+P189,Ahmed El Fassi,Ahmed El Mansouri,different,different_surname,test,yes
+P190,Khadija Tahiri,Khadija Tazi,different,different_surname,build,yes
+P191,Omar Filali,Omar Jilali,different,different_surname,test,yes
+P192,Hassan Naciri,Hassan Nasri,different,different_surname,build,yes
+P193,Said Cherkaoui,Said Chraibi,different,different_surname,test,yes
+P194,Mohamed Benjelloun,Mohamed Benkirane,different,different_surname,build,yes
+P195,رشيد بن علي,Rachid Benomar,different,different_surname,test,yes
+P196,Rachid Benali,Hamid Benali,different,different_first_name,build,yes
+P197,Samira El Amrani,Naima El Amrani,different,different_first_name,test,yes
+P198,Youssef Bennani,Yassine Bennani,different,different_first_name,build,yes
+P199,Hicham Tazi,Hamza Tazi,different,different_first_name,test,yes
+P200,Mohamed Alaoui,Ahmed Alaoui,different,different_first_name,build,yes
+P201,Khadija Berrada,Khalid Berrada,different,different_first_name,test,yes
+P202,Salma Idrissi,Asma Idrissi,different,different_first_name,build,yes
+P203,Omar Fassi,Anouar Fassi,different,different_first_name,test,yes
+P204,Abdelkader,Abdelkarim,different,abd_root,build,yes
+P205,Abderrahmane,Abderrahim,different,abd_root,test,yes
+P206,Abdellah,Abdelali,different,abd_root,build,yes
+P207,Abdelaziz,Abdelhamid,different,abd_root,test,yes
+P208,Abdelhak,Abdelhadi,different,abd_root,build,yes
+P209,Abdessamad,Abdeslam,different,abd_root,test,yes
+P210,Abdelmajid,Abdelmalek,different,abd_root,build,yes
+P211,Abdellatif,Abdelouahed,different,abd_root,test,yes
+P212,Abdelkader,Kader,different,abd_root,build,yes
+P213,عبد الرحمن,Abderrahim,different,abd_root,test,yes
+P214,Benali,Benomar,different,ben_root,build,yes
+P215,Bensaid,Bensouda,different,ben_root,test,yes
+P216,Benmoussa,Benaissa,different,ben_root,build,yes
+P217,Bennani,Bennis,different,ben_root,test,yes
+P218,Benkirane,Benjelloun,different,ben_root,build,yes
+P219,Benyoussef,Benyahia,different,ben_root,test,yes
+P220,Benchekroun,Benkirane,different,ben_root,build,yes
