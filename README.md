@@ -4,7 +4,7 @@ Finds Arabic names that may be the same but are spelled differently, starting wi
 
 A customer called **Rachid Benali** could appear on another list as **Rashid Bin Ali** or **رشيد بن علي**. A basic search can miss that. This tool compares how the names sound, gives a score, and explains why.
 
-> **Status: early version.** The 220 name pairs were drafted with AI help. A person then checked all of them: 37 without seeing the draft labels, and 183 with the labels visible.
+> **Status: early version.** The 220 name pairs are made up. A person checked all of the draft labels: 37 without seeing them first, and 183 with the labels visible.
 
 ## Example
 
